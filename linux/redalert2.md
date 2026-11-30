@@ -2,7 +2,7 @@
 title: Red Alert 2 & Yuri's Revenge (CnCNet) on Linux
 category: Linux
 logo: { src: /assets/logos/redalert2.svg }
-updated: 2026-11-27
+updated: 2026-11-30
 keywords:
     - "CnCNet"
     - "Red Alert 2"
@@ -58,6 +58,23 @@ $ dotnet --list-runtimes | grep 'NETCore.App 8\.'
 2. Put the RA2 + YR game files (`ra2.mix`, `ra2md.mix`, `gamemd.exe`, ...) in the **same folder** as the client. Symlinks do not work, move them.
 3. Fix file name case (below).
 4. Start: `./YRLauncherUnix.sh`
+
+### Full game from ISOs (not portable)
+
+Only the `.mix` files are needed. No Wine install of the discs.
+
+```bash
+# raw 2352-byte .img dumps: 7z cannot open them, convert first
+$ ccd2iso "Ra2 Allied.img" allied.iso
+$ 7z x allied.iso -oallied && 7z x allied/INSTALL/Game1.CAB -oallied/cab
+$ 7z x yuri.iso -oyuri && 7z x yuri/Install/Game1.cab -oyuri/cab
+```
+
+Copy into the client folder with `cp -n`:
+
+- Allied/Soviet disc: `ra2.mix`, `language.mix` (from the cab), `theme.mix`, `multi.mix`, `maps01.mix`, `maps02.mix`
+- Yuri's Revenge disc: `ra2md.mix`, `langmd.mix` (from the cab), `thememd.mix`, `multimd.mix`, `mapsmd03.mix`
+- Skip `movies*.mix` / `movmd03.mix` (~700 MB) unless you want cutscenes.
 
 ## Helpers
 <!-- {: .-one-column} -->
