@@ -70,11 +70,11 @@ $ 7z x allied.iso -oallied && 7z x allied/INSTALL/Game1.CAB -oallied/cab
 $ 7z x yuri.iso -oyuri && 7z x yuri/Install/Game1.cab -oyuri/cab
 ```
 
-Copy into the client folder with `cp -n`:
+Copy into the client folder with `cp -n` (the client lists the movies and `BINKW32.DLL` as required, so do not skip them):
 
-- Allied/Soviet disc: `ra2.mix`, `language.mix` (from the cab), `theme.mix`, `multi.mix`, `maps01.mix`, `maps02.mix`
-- Yuri's Revenge disc: `ra2md.mix`, `langmd.mix` (from the cab), `thememd.mix`, `multimd.mix`, `mapsmd03.mix`
-- Skip `movies*.mix` / `movmd03.mix` (~700 MB) unless you want cutscenes.
+- Allied/Soviet disc: `ra2.mix`, `language.mix` (from the cab), `theme.mix`, `multi.mix`, `maps01.mix`, `maps02.mix`, `movies01.mix` (Allied) / `movies02.mix` (Soviet), `INSTALL/BINKW32.DLL`
+- Yuri's Revenge disc: `ra2md.mix`, `langmd.mix` (from the cab), `thememd.mix`, `multimd.mix`, `mapsmd03.mix`, `movmd03.mix`
+- Then fix the file name case (see Helpers), e.g. `maps01.mix` must be `MAPS01.MIX`.
 
 ## Helpers
 <!-- {: .-one-column} -->
