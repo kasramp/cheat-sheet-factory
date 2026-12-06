@@ -2,7 +2,7 @@
 title: shell
 category: Linux
 logo: { set: simple-icons, name: gnubash }
-updated: 2022-10-10
+updated: 2026-12-06
 keywords:
     - "shell"
     - "bash"
@@ -52,6 +52,9 @@ intro: |
 | Bash delete to the end of a word: | `Alt + d` |
 | Bash reverse search: | `Ctrl + r` |
 | Mount flash drive: | `sudo fdisk -l && udisksctl mount --block-device /dev/sd[b][1]` |
+| Mount external hdd (no root): | `udisksctl mount -b /dev/sdb1` |
+| Umount external hdd (no root): | `udisksctl unmount -b /dev/sdb1` |
+| Poweroff unmounted external hdd (no root): | `udisksctl power-off -b /dev/sdb` |
 | Connect to WiFi: | `sudo nmtui` |
 | Convert tree command output to ASCII characters: | `tree | sed 's/â”œ/\+/g; s/â”€/-/g; s/â””/\\/g'` |
 | Epub reader: | `sudo apt install fbreader` |
