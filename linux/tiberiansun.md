@@ -1,7 +1,7 @@
 ---
 title:  Tiberian Sun & Firestorm (CnCNet) on Linux (Mint)
 category: Linux
-logo: { src: /assets/logos/redalert2.svg }
+logo: { src: /assets/logos/tiberiansun.svg }
 updated: 2026-12-13
 keywords:
     - "CnCNet"
@@ -49,16 +49,12 @@ $ /usr/games/cncnet
 
 The launcher automatically:
 
-1. Creates a dedicated Wine prefix.
-2. Downloads the CnCNet Windows installer.
-3. Installs the CnCNet client.
-4. Starts the client.
+  1. Creates a dedicated Wine prefix.
+  2. Downloads the CnCNet Windows installer.
+  3. Installs the CnCNet client.
+  4. Starts the client.
 
-## Wine configuration
-
-CnCNet uses the `CnCNet uses:` and doesn't use `CnCNet uses:`.
-
-### Troubleshooting
+## Troubleshooting
 
 If you got font not found error like:
 
